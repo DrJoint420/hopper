@@ -1,0 +1,253 @@
+<?xml version='1.0' encoding='utf-8'?>
+<vehicle type="Mininghopper">
+  <annotation>Mining Hopper with engine, automatic gate and transport frame.</annotation>
+  <storeData>
+    <name>$l10n_shopItem_miningHopper</name>
+    <functions>
+      <function>$l10n_hopper200K_function</function>
+    </functions>
+    <image>store_hopper.dds</image>
+    <price>126000</price>
+    <lifetime>600</lifetime>
+    <brand>LIZARD</brand>
+    <category>belts</category>
+  </storeData>
+  <base>
+    <typeDesc>$l10n_typeDesc_belt</typeDesc>
+    <filename>hopper_080.i3d</filename>
+    <size width="8.16" length="8.08" height="9.120000000000001" />
+    <components>
+      <component centerOfMass="0 1.6 0" solverIterationCount="40" mass="20000" />
+    </components>
+    <schemaOverlay name="IMPLEMENT" />
+    <mapHotspot type="OTHER" />
+  </base>
+  <enterable isTabbable="true">
+    <exitPoint node="0>17" />
+    <enterReferenceNode node="0>18" />
+    <cameras>
+      <camera node="0>19|0" rotatable="true" rotateNode="0>19" limit="true" useWorldXZRotation="true" rotMinX="-1.4" rotMaxX="1" transMin="6.4" transMax="48.0" translation="0 0 22" rotation="-17.5 180 0" />
+    </cameras>
+  </enterable>
+  <drivable>
+    <cruiseControl minSpeed="0.01" />
+  </drivable>
+  <motorized>
+    <consumerConfigurations>
+      <consumerConfiguration>
+        <consumer fillUnitIndex="2" usage="5" fillType="diesel" />
+      </consumerConfiguration>
+    </consumerConfigurations>
+    <motorConfigurations>
+      <motorConfiguration name="200K" price="0" hp="15">
+        <motor torqueScale="0.2" minRpm="850" maxRpm="2200" maxForwardSpeed="1" maxBackwardSpeed="1" brakeForce="1">
+          <torque normRpm="0.4" torque="0.9" />
+          <torque normRpm="0.6" torque="1" />
+          <torque normRpm="1" torque="0.7" />
+        </motor>
+        <transmission minForwardGearRatio="150" maxForwardGearRatio="320" minBackwardGearRatio="150" maxBackwardGearRatio="320" />
+      </motorConfiguration>
+    </motorConfigurations>
+    <sounds>
+      <motor template="engineSmallVintage" file="$data/vehicles/agi/bcx3/sounds/conveyorEngine_loop.gls" linkNodeOffset="1.9600000000000002 4.336 0.0" volumeScale="0.9">
+        <volume indoor="0.6" outdoor="1.5" />
+      </motor>
+    </sounds>
+    <dashboards>
+      <dashboard displayType="ROT" valueType="ignitionState" node="0>37|0|12" minRot="0" maxRot="-90" rotAxis="1" doInterpolation="false" />
+    </dashboards>
+  </motorized>
+  <fillUnit>
+    <fillUnitConfigurations>
+      <fillUnitConfiguration>
+        <fillUnits fillTypeChangeThreshold="0">
+          <fillUnit unitTextOverride="$l10n_unit_literShort" fillTypeCategories="bulk" capacity="200000" updateMass="false">
+            <exactFillRootNode node="0>13" />
+            <fillRootNode node="0>14" />
+          </fillUnit>
+          <fillUnit unitTextOverride="$l10n_unit_literShort" showOnHud="false" showInShop="false" fillTypes="diesel" capacity="45">
+            <exactFillRootNode node="0>35" />
+          </fillUnit>
+        </fillUnits>
+      </fillUnitConfiguration>
+    </fillUnitConfigurations>
+  </fillUnit>
+  <fillVolume>
+    <fillVolumeConfigurations>
+      <fillVolumeConfiguration>
+        <volumes>
+          <volume node="0>12" fillUnitIndex="1" maxDelta="0.1" maxAllowedHeapAngle="20" />
+        </volumes>
+      </fillVolumeConfiguration>
+    </fillVolumeConfigurations>
+  </fillVolume>
+  <dischargeable stopDischargeOnDeactivate="false" requiresTipOcclusionArea="false">
+    <dischargeNode node="0>15" emptySpeed="8000" fillUnitIndex="1" canStartDischargeAutomatically="true" canDischargeToGround="false" stopDischargeIfNotPossible="true">
+      <raycast maxDistance="10" useWorldNegYDirection="true" />
+      <info width="0.4" length="0.4" />
+      <effects>
+        <effectNode effectClass="PipeEffect" effectNode="0>16|0" materialType="pipe" materialTypeId="1" maxBending="0" delay="0" shapeScaleSpread="1 1 0.12 0" extraDistance="0.3" />
+      </effects>
+    </dischargeNode>
+  </dischargeable>
+  <conveyorBelt dischargeNodeIndex="1" startPercentage="0" />
+  <ai>
+    <agentAttachment useSize="true" rotCenterPosition="0 0" />
+  </ai>
+  <animations>
+    <animation name="hydraulicGate">
+      <part node="0>34|0" startTime="0" endTime="2.5" startTrans="0 0 0" endTrans="0 0 1.72" />
+    </animation>
+    <animation name="panelStartPress">
+      <part node="0>37|0|2" startTime="0" endTime=".1" startTrans="0 -0.5 0" endTrans="0 -0.5 -0.004" />
+      <part node="0>37|0|2" startTime=".1" endTime=".2" startTrans="0 -0.5 -0.004" endTrans="0 -0.5 0" />
+    </animation>
+    <animation name="panelStopPress">
+      <part node="0>37|0|3" startTime="0" endTime=".1" startTrans="0 -0.5 0" endTrans="0 -0.5 -0.004" />
+      <part node="0>37|0|3" startTime=".1" endTime=".2" startTrans="0 -0.5 -0.004" endTrans="0 -0.5 0" />
+    </animation>
+    <animation name="panelUnlockPress">
+      <part node="0>37|0|8" startTime="0" endTime=".1" startTrans="0 -0.5 0" endTrans="0 -0.5 -0.004" />
+      <part node="0>37|0|8" startTime=".1" endTime=".2" startTrans="0 -0.5 -0.004" endTrans="0 -0.5 0" />
+    </animation>
+    <animation name="panelLockPress">
+      <part node="0>37|0|9" startTime="0" endTime=".1" startTrans="0 -0.5 0" endTrans="0 -0.5 -0.004" />
+      <part node="0>37|0|9" startTime=".1" endTime=".2" startTrans="0 -0.5 -0.004" endTrans="0 -0.5 0" />
+    </animation>
+  </animations>
+  <i3dMappings>
+    <i3dMapping id="dieselFillRoot" node="0>35" />
+    <i3dMapping id="hydraulicGate" node="0>34" />
+    <i3dMapping id="gateSlide" node="0>34|0" />
+    <i3dMapping id="body" node="0>0" />
+    <i3dMapping id="postCollision0" node="0>1" />
+    <i3dMapping id="postCollision1" node="0>2" />
+    <i3dMapping id="footCollision1" node="0>3" />
+    <i3dMapping id="postCollision2" node="0>4" />
+    <i3dMapping id="footCollision2" node="0>5" />
+    <i3dMapping id="postCollision3" node="0>6" />
+    <i3dMapping id="footCollision3" node="0>7" />
+    <i3dMapping id="wallCollision0" node="0>8" />
+    <i3dMapping id="wallCollision1" node="0>9" />
+    <i3dMapping id="wallCollision2" node="0>10" />
+    <i3dMapping id="wallCollision3" node="0>11" />
+    <i3dMapping id="fillVolume" node="0>12" />
+    <i3dMapping id="exactFillRootNode" node="0>13" />
+    <i3dMapping id="fillAim" node="0>14" />
+    <i3dMapping id="dischargeNode" node="0>15" />
+    <i3dMapping id="effectMount" node="0>16" />
+    <i3dMapping id="exitPoint" node="0>17" />
+    <i3dMapping id="enterPoint" node="0>18" />
+    <i3dMapping id="cameraRot" node="0>19" />
+    <i3dMapping id="camera" node="0>19|0" />
+    <i3dMapping id="motorMount" node="0>20" />
+    <i3dMapping id="motorHousing" node="0>21" />
+    <i3dMapping id="motorFin0" node="0>22" />
+    <i3dMapping id="motorFin1" node="0>23" />
+    <i3dMapping id="motorFin2" node="0>24" />
+    <i3dMapping id="motorFin3" node="0>25" />
+    <i3dMapping id="motorFin4" node="0>26" />
+    <i3dMapping id="motorFin5" node="0>27" />
+    <i3dMapping id="motorFin6" node="0>28" />
+    <i3dMapping id="motorFin7" node="0>29" />
+    <i3dMapping id="gearbox" node="0>30" />
+    <i3dMapping id="controlBox" node="0>31" />
+    <i3dMapping id="buttonStart" node="0>32" />
+    <i3dMapping id="buttonStop" node="0>33" />
+    <i3dMapping id="pipeEffect" node="0>16|0" />
+    <i3dMapping id="powerpack_panel_cabinet_0" node="0>37|0|0" />
+    <i3dMapping id="powerpack_panel_buttons_0" node="0>37|0|1" />
+    <i3dMapping id="powerpack_panel_button_conveyor_strt_1_0" node="0>37|0|2" />
+    <i3dMapping id="powerpack_panel_button_conveyor_strt_2_0" node="0>37|0|3" />
+    <i3dMapping id="powerpack_panel_button_conveyor_UpDwn_1_0" node="0>37|0|4" />
+    <i3dMapping id="powerpack_panel_button_conveyor_UpDwn_2_0" node="0>37|0|5" />
+    <i3dMapping id="powerpack_panel_button_light_1_0" node="0>37|0|6" />
+    <i3dMapping id="powerpack_panel_button_light_2_0" node="0>37|0|7" />
+    <i3dMapping id="powerpack_panel_button_pwrtvl_1_0" node="0>37|0|8" />
+    <i3dMapping id="powerpack_panel_button_pwrtvl_2_0" node="0>37|0|9" />
+    <i3dMapping id="powerpack_panel_button_stinger_1_0" node="0>37|0|10" />
+    <i3dMapping id="powerpack_panel_button_stinger_2_0" node="0>37|0|11" />
+    <i3dMapping id="powerpack_panel_starting_key_0" node="0>37|0|12" />
+    <i3dMapping id="powerpack_panel_button_estop_0" node="0>37|0|13" />
+    <i3dMapping id="powerpack_panel_light1_0" node="0>37|0|14" />
+    <i3dMapping id="powerpack_panel_light2_0" node="0>37|0|15" />
+    <i3dMapping id="powerpack_panel_glass_0" node="0>37|0|16" />
+    <i3dMapping id="powerpack_mounts" node="0>37|0|17" />
+    <i3dMapping id="panel_clickPoint_start_1" node="0>37|0|18" />
+    <i3dMapping id="panel_clickPoint_start_2" node="0>37|0|19" />
+    <i3dMapping id="panel_clickPoint_travel_mode_1" node="0>37|0|20" />
+    <i3dMapping id="panel_clickPoint_travel_mode_2" node="0>37|0|21" />
+    <i3dMapping id="panel_clickPoint_light_1" node="0>37|0|22" />
+    <i3dMapping id="panel_clickPoint_light_2" node="0>37|0|23" />
+    <i3dMapping id="panel_clickPoint_pivot_On" node="0>37|0|24" />
+    <i3dMapping id="panel_clickPoint_pivot_Off" node="0>37|0|25" />
+    <i3dMapping id="panel_clickPoint_fold_Up" node="0>37|0|26" />
+    <i3dMapping id="panel_clickPoint_fold_Down" node="0>37|0|27" />
+    <i3dMapping id="panel_clickPoint_ignition1" node="0>37|0|28" />
+    <i3dMapping id="panel_clickPoint_ignition2" node="0>37|0|29" />
+    <i3dMapping id="panel_clickPoint_estop" node="0>37|0|30" />
+    <i3dMapping id="panelInteractionArea" node="0>37|0|31" />
+    <i3dMapping id="transportFrame" node="0>37|1" />
+    <i3dMapping id="transportCollision0" node="0>40|0|0" />
+    <i3dMapping id="transportCollision1" node="0>40|1|0" />
+    <i3dMapping id="transportCollision2" node="0>40|2|0" />
+    <i3dMapping id="transportCollision3" node="0>40|3|0" />
+    <i3dMapping id="towHook0" node="0>37|2" />
+    <i3dMapping id="liftHook0" node="0>37|2|2" />
+    <i3dMapping id="liftHook0Reverse" node="0>37|2|3" />
+    <i3dMapping id="towHook1" node="0>37|3" />
+    <i3dMapping id="liftHook1" node="0>37|3|2" />
+    <i3dMapping id="liftHook1Reverse" node="0>37|3|3" />
+    <i3dMapping id="towHook2" node="0>37|4" />
+    <i3dMapping id="liftHook2" node="0>37|4|2" />
+    <i3dMapping id="liftHook2Reverse" node="0>37|4|3" />
+    <i3dMapping id="towHook3" node="0>37|5" />
+    <i3dMapping id="liftHook3" node="0>37|5|2" />
+    <i3dMapping id="liftHook3Reverse" node="0>37|5|3" />
+    <i3dMapping id="transportCollision4" node="0>40|0|1" />
+    <i3dMapping id="transportCollision5" node="0>40|1|1" />
+    <i3dMapping id="transportCollision6" node="0>40|2|1" />
+    <i3dMapping id="transportCollision7" node="0>40|3|1" />
+  </i3dMappings>
+  <dashboard>
+    <groups>
+      <group name="MOTOR_ACTIVE" isMotorStarting="true" isMotorRunning="true" />
+    </groups>
+    <default />
+  </dashboard>
+  <interactiveControl>
+    <interactiveControls>
+      <interactiveControl posText="$l10n_miningHopper_start" negText="$l10n_miningHopper_stop" allowsSaving="false">
+        <clickPoint node="0>37|0|28" size=".022" type="OUTDOOR" iconType="IGNITIONKEY" alignToCamera="false" forcedStateValue="1" />
+        <clickPoint node="0>37|0|29" size=".022" type="OUTDOOR" iconType="IGNITIONKEY" alignToCamera="false" forcedStateValue="0" />
+        <function name="HOPPER_ENGINE" />
+      </interactiveControl>
+      <interactiveControl posText="$l10n_miningHopper_transportOn" negText="$l10n_miningHopper_transportOff" allowsSaving="false">
+        <clickPoint node="0>37|0|20" size=".022" type="OUTDOOR" iconType="CROSS" alignToCamera="false" forcedStateValue="1" />
+        <clickPoint node="0>37|0|21" size=".022" type="OUTDOOR" iconType="CROSS" alignToCamera="false" forcedStateValue="0" />
+        <function name="HOPPER_TRANSPORT" />
+      </interactiveControl>
+      <interactiveControl posText="$l10n_miningHopper_emergencyStop" negText="$l10n_miningHopper_emergencyStop" allowsSaving="false">
+        <clickPoint node="0>37|0|30" size=".022" type="OUTDOOR" iconType="CROSS" alignToCamera="false" />
+        <function name="HOPPER_STOP" />
+      </interactiveControl>
+      <interactiveControl posText="$l10n_miningHopper_unlock" negText="$l10n_miningHopper_lock" allowsSaving="false">
+        <clickPoint node="0>37|0|24" size=".022" type="OUTDOOR" iconType="CROSS" alignToCamera="false" forcedStateValue="0" />
+        <clickPoint node="0>37|0|25" size=".022" type="OUTDOOR" iconType="CROSS" alignToCamera="false" forcedStateValue="1" />
+        <function name="HOPPER_LOCK" />
+      </interactiveControl>
+    </interactiveControls>
+  </interactiveControl>
+  <attachable>
+    <inputAttacherJoints>
+      <inputAttacherJoint node="0>37|2|2" jointType="bigBag" lowerRotLimitScale="1 1 1" upperRotLimitScale="1 1 1" attachAngleLimitAxis="3" needsLowering="false" allowsLowering="false" forceSelectionOnAttach="false" allowTurnOn="false" allowFolding="false" />
+      <inputAttacherJoint node="0>37|2|3" jointType="bigBag" lowerRotLimitScale="1 1 1" upperRotLimitScale="1 1 1" attachAngleLimitAxis="3" needsLowering="false" allowsLowering="false" forceSelectionOnAttach="false" allowTurnOn="false" allowFolding="false" />
+      <inputAttacherJoint node="0>37|3|2" jointType="bigBag" lowerRotLimitScale="1 1 1" upperRotLimitScale="1 1 1" attachAngleLimitAxis="3" needsLowering="false" allowsLowering="false" forceSelectionOnAttach="false" allowTurnOn="false" allowFolding="false" />
+      <inputAttacherJoint node="0>37|3|3" jointType="bigBag" lowerRotLimitScale="1 1 1" upperRotLimitScale="1 1 1" attachAngleLimitAxis="3" needsLowering="false" allowsLowering="false" forceSelectionOnAttach="false" allowTurnOn="false" allowFolding="false" />
+      <inputAttacherJoint node="0>37|4|2" jointType="bigBag" lowerRotLimitScale="1 1 1" upperRotLimitScale="1 1 1" attachAngleLimitAxis="3" needsLowering="false" allowsLowering="false" forceSelectionOnAttach="false" allowTurnOn="false" allowFolding="false" />
+      <inputAttacherJoint node="0>37|4|3" jointType="bigBag" lowerRotLimitScale="1 1 1" upperRotLimitScale="1 1 1" attachAngleLimitAxis="3" needsLowering="false" allowsLowering="false" forceSelectionOnAttach="false" allowTurnOn="false" allowFolding="false" />
+      <inputAttacherJoint node="0>37|5|2" jointType="bigBag" lowerRotLimitScale="1 1 1" upperRotLimitScale="1 1 1" attachAngleLimitAxis="3" needsLowering="false" allowsLowering="false" forceSelectionOnAttach="false" allowTurnOn="false" allowFolding="false" />
+      <inputAttacherJoint node="0>37|5|3" jointType="bigBag" lowerRotLimitScale="1 1 1" upperRotLimitScale="1 1 1" attachAngleLimitAxis="3" needsLowering="false" allowsLowering="false" forceSelectionOnAttach="false" allowTurnOn="false" allowFolding="false" />
+    </inputAttacherJoints>
+  </attachable>
+<baseColorConfigurations title="$l10n_miningHopper_colorHopper" useDefaultColors="true" price="0" defaultColorMaterialTemplateName="calibratedPaint"><baseColorConfiguration materialTemplateName="SHARED_RED1" /><material materialSlotName="hopperPaint" /></baseColorConfigurations><designColorConfigurations title="$l10n_miningHopper_colorBeams" useDefaultColors="true" price="0" defaultColorMaterialTemplateName="calibratedPaint"><designColorConfiguration materialTemplateName="SHARED_BLACKJET" /><material materialSlotName="beamsPaint" /></designColorConfigurations><designColor2Configurations title="$l10n_miningHopper_colorFrame" useDefaultColors="true" price="0" defaultColorMaterialTemplateName="calibratedPaint"><designColor2Configuration materialTemplateName="SHARED_GREY3" /><material materialSlotName="framePaint" /></designColor2Configurations></vehicle>

@@ -1,0 +1,875 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="hopper_080.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+    <File fileId="5" filename="$data/shaders/vehicleShader.xml"/>
+    <File fileId="14" filename="$data/shared/default_normal.png"/>
+    <File fileId="62" filename="$data/shared/default_vmask.dds"/>
+    <File fileId="7" filename="$data/shared/detailLibrary/flat_normal.dds"/>
+    <File fileId="32" filename="$data/shared/detailLibrary/metallic/clear_diffuse.png"/>
+    <File fileId="31" filename="$data/shared/detailLibrary/metallic/clear_specular.png"/>
+    <File fileId="39" filename="$data/shared/detailLibrary/metallic/glass/glassClear02_specular.png"/>
+    <File fileId="43" filename="$data/shared/detailLibrary/metallic/glass/glassClear03_specular.png"/>
+    <File fileId="34" filename="$data/shared/detailLibrary/metallic/scratched_diffuse.png"/>
+    <File fileId="33" filename="$data/shared/detailLibrary/metallic/scratched_specular.png"/>
+    <File fileId="41" filename="$data/shared/detailLibrary/metallic/silverScratched_diffuse.png"/>
+    <File fileId="40" filename="$data/shared/detailLibrary/metallic/silverScratched_specular.png"/>
+    <File fileId="42" filename="$data/shared/detailLibrary/mixed/noise2_specular.png"/>
+    <File fileId="8" filename="$data/shared/detailLibrary/nonMetallic/metal/metalPainted_diffuse.dds"/>
+    <File fileId="6" filename="$data/shared/detailLibrary/nonMetallic/metal/metalPainted_specular.dds"/>
+    <File fileId="38" filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticPainted_diffuse.png"/>
+    <File fileId="37" filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticPainted_specular.png"/>
+    <File fileId="30" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubberBlack_diffuse.png"/>
+    <File fileId="29" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubber_normal.png"/>
+    <File fileId="28" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubber_specular.png"/>
+    <File fileId="61" filename="$data/shared/white_diffuse.dds"/>
+    <File fileId="59" filename="$data/shared/window_diffuse.dds"/>
+    <File fileId="60" filename="$data/shared/window_specular.dds"/>
+    <File fileId="55" filename="assets/panel/39_vehicleShader.xml"/>
+    <File fileId="35" filename="assets/panel/40_default_normal.dds"/>
+    <File fileId="36" filename="assets/panel/41_gen_wear_dirt_2.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="bracketSteel" materialId="3965" diffuseColor="0.0862745 0.109804 0.121569 1">
+    </Material>
+    <Material name="bracketZinc" materialId="3966" diffuseColor="0.380392 0.4 0.419608 1" specularColor="0.501961 1 1">
+    </Material>
+    <Material name="bronzeScratchedMat" materialId="3967" diffuseColor="0.8 0.8 0.8 1" specularColor="0.6 1 0" customShaderId="5">
+      <Custommap name="detailSpecular" fileId="33"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="34"/>
+      <CustomParameter name="colorScale" value="0.9647 0.4179 0.147"/>
+    </Material>
+    <Material name="chromeMat_bolts" materialId="3968" diffuseColor="0.8 0.8 0.8 1" specularColor="0.6 1 0" customShaderId="5">
+      <Custommap name="detailSpecular" fileId="31"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="32"/>
+    </Material>
+    <Material name="chromeRod" materialId="3969" diffuseColor="0.721569 0.768628 0.8 1" specularColor="0.901961 1 0">
+    </Material>
+    <Material name="darkSteel" materialId="3970" diffuseColor="0.0901961 0.109804 0.121569 1" specularColor="0.301961 1 0">
+    </Material>
+    <Material name="default_mat" materialId="3971" diffuseColor="0.501961 0.501961 0.501961 1">
+      <Normalmap fileId="14"/>
+    </Material>
+    <Material name="framePaint" materialId="4789" diffuseColor="0.8 0.8 0.8 1" specularColor="0.6 1 0" customShaderId="5">
+      <Custommap name="detailSpecular" fileId="6"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="8"/>
+      <CustomParameter name="colorScale" value="0.580392 0.619608 0.6"/>
+    </Material>
+    <Material name="galvanizedSteel" materialId="3972" diffuseColor="0.580392 0.619608 0.6 1" specularColor="0.34902 1 0">
+    </Material>
+    <Material name="gateSteel" materialId="3973" diffuseColor="0.439216 0.490196 0.478431 1" specularColor="0.4 1 0">
+    </Material>
+    <Material name="goldScratchedMat" materialId="3974" diffuseColor="0.8 0.8 0.8 1" specularColor="0.6 1 0" customShaderId="5">
+      <Custommap name="detailSpecular" fileId="33"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="34"/>
+      <CustomParameter name="colorScale" value="1 0.5776 0.1022"/>
+    </Material>
+    <Material name="Mat_6" materialId="3976" customShaderId="5">
+      <Texture fileId="61"/>
+      <Normalmap fileId="14"/>
+      <Glossmap fileId="62"/>
+      <Custommap name="detailSpecular" fileId="6"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="8"/>
+      <CustomParameter name="colorScale" value="0.012 0.012 0.012"/>
+      <CustomParameter name="smoothnessScale" value="0.75"/>
+      <CustomParameter name="metalnessScale" value="0"/>
+    </Material>
+    <Material name="metalPaintedRed_Tank" materialId="3977" diffuseColor="0.8 0.8 0.8 1" specularColor="0.6 1 0" customShaderId="5">
+      <Custommap name="detailSpecular" fileId="6"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="8"/>
+      <CustomParameter name="colorScale" value="0.016 0.037 0.24"/>
+    </Material>
+    <Material name="motorBlue" materialId="3978" diffuseColor="0.0392157 0.180392 0.278431 1" specularColor="0.301961 1 0">
+    </Material>
+    <Material name="polishedChromePistonRods" materialId="3979" diffuseColor="0.65098 0.65098 0.65098 1" specularColor="0.980392 1 1">
+    </Material>
+    <Material name="powerpack_panel_BlackPaint" materialId="3980" diffuseColor="0.00784314 0.00784314 0.00784314 1" emissiveColor="0 0 0 1" specularColor="0.713726 1 0.47451">
+    </Material>
+    <Material name="powerpack_panel_Conveyor" materialId="3981">
+    </Material>
+    <Material name="powerpack_panel_Conveyor" materialId="3982" diffuseColor="0.8 0.8 0.8 1" customShaderId="55" customShaderVariation="colorMask">
+      <Normalmap fileId="35"/>
+      <Glossmap fileId="36"/>
+      <CustomParameter name="colorMat0" value="0.325 0.2758 0.1835 1"/>
+      <CustomParameter name="colorMat1" value="0.03 0.03 0.03 47"/>
+      <CustomParameter name="colorMat2" value="0.5 0 0 48"/>
+      <CustomParameter name="colorMat3" value="0.55 0.55 0.75 47"/>
+      <CustomParameter name="colorMat4" value="0 0 1 47"/>
+      <CustomParameter name="colorMat5" value="0 0 0 5"/>
+      <CustomParameter name="colorMat6" value="0.5356 0.0254 0.025 5"/>
+      <CustomParameter name="colorMat7" value="0 0.0409 0.275 5"/>
+    </Material>
+    <Material name="powerpack_panel_Conveyor_glassClear02" materialId="3983" diffuseColor="0.8 0.8 0.8 1" customShaderId="5">
+      <Normalmap fileId="35"/>
+      <Glossmap fileId="36"/>
+      <Custommap name="detailSpecular" fileId="39"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="32"/>
+      <CustomParameter name="colorScale" value="0.55 0.55 0.75"/>
+    </Material>
+    <Material name="powerpack_panel_Conveyor_glassClear03" materialId="3984" diffuseColor="0.8 0.8 0.8 1" customShaderId="5">
+      <Normalmap fileId="35"/>
+      <Glossmap fileId="36"/>
+      <Custommap name="detailSpecular" fileId="43"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="32"/>
+    </Material>
+    <Material name="powerpack_panel_Conveyor_halfMetalNoise2" materialId="3985" diffuseColor="0.8 0.8 0.8 1" customShaderId="5">
+      <Normalmap fileId="35"/>
+      <Glossmap fileId="36"/>
+      <Custommap name="detailSpecular" fileId="42"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="32"/>
+    </Material>
+    <Material name="powerpack_panel_Conveyor_plasticPainted" materialId="3986" diffuseColor="0.8 0.8 0.8 1" customShaderId="5">
+      <Normalmap fileId="35"/>
+      <Glossmap fileId="36"/>
+      <Custommap name="detailSpecular" fileId="37"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="38"/>
+      <CustomParameter name="colorScale" value="0.35 0.38 0.41"/>
+    </Material>
+    <Material name="powerpack_panel_Conveyor_silverScratched" materialId="3987" diffuseColor="0.8 0.8 0.8 1" customShaderId="5">
+      <Normalmap fileId="35"/>
+      <Glossmap fileId="36"/>
+      <Custommap name="detailSpecular" fileId="40"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="41"/>
+    </Material>
+    <Material name="powerpack_panel_glass_metalPainted" materialId="3988" alphaBlending="true" customShaderId="5">
+      <Texture fileId="59"/>
+      <Normalmap fileId="14"/>
+      <Glossmap fileId="60"/>
+      <Custommap name="detailSpecular" fileId="6"/>
+      <Custommap name="detailNormal" fileId="7"/>
+      <Custommap name="detailDiffuse" fileId="8"/>
+    </Material>
+    <Material name="powerpack_panel_light" materialId="3989" diffuseColor="0.8 0.8 0.8 1" specularColor="0.494118 1 0" customShaderId="55" customShaderVariation="staticLight">
+      <CustomParameter name="colorMat0" value="0.01 0.18 0.02 27"/>
+    </Material>
+    <Material name="powerpack_panel_Metalchrome" materialId="3990" diffuseColor="0.827451 0.827451 0.827451 1" emissiveColor="0 0 0 1" specularColor="0.894118 1 0.847059">
+    </Material>
+    <Material name="powerpack_panel_PlasticGreen" materialId="3991" diffuseColor="0.0156863 0.403922 0.054902 1" emissiveColor="0 0 0 1" specularColor="0.819608 1 0">
+    </Material>
+    <Material name="powerpack_panel_PlasticRed" materialId="3992" diffuseColor="0.8 0 0.00784314 1" specularColor="0.494118 1 0">
+    </Material>
+    <Material name="powerpack_panel_PlasticWhite" materialId="3993" diffuseColor="0.894118 0.894118 0.894118 1" emissiveColor="0 0 0 1" specularColor="0.713726 1 0.47451">
+    </Material>
+    <Material name="powerpack_panel_PlasticYellow" materialId="3994" diffuseColor="0.8 0.482353 0.00784314 1" emissiveColor="0 0 0 1" specularColor="0.494118 1 0">
+    </Material>
+    <Material name="red" materialId="3995" diffuseColor="0.65098 0.0117647 0.00784314 1" specularColor="0.501961 1 1">
+    </Material>
+    <Material name="rubberBlackHosesMat" materialId="3996" diffuseColor="0.8 0.8 0.8 1" specularColor="0.6 1 0" customShaderId="5">
+      <Custommap name="detailSpecular" fileId="28"/>
+      <Custommap name="detailNormal" fileId="29"/>
+      <Custommap name="detailDiffuse" fileId="30"/>
+      <CustomParameter name="colorScale" value="0.01 0.01 0.01"/>
+      <CustomParameter name="porosity" value="0.5"/>
+    </Material>
+    <Material name="rubberHose" materialId="3997" diffuseColor="0.0235294 0.027451 0.0313726 1">
+    </Material>
+    <Material name="transportSteel" materialId="3998" diffuseColor="0.160784 0.188235 0.2 1" specularColor="0.501961 1 1">
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="hopper_080.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="hopper_component1" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4200" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972">
+      <Shape name="body" scale="0.8 0.8 0.8" shapeId="2" nodeId="4201" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+      <Shape name="postCollision0" shapeId="3" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4202" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="postCollision1" shapeId="4" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4203" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="footCollision1" shapeId="5" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4204" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="postCollision2" shapeId="6" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4205" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="footCollision2" shapeId="7" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4206" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="postCollision3" shapeId="8" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4207" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="footCollision3" shapeId="9" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4208" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="wallCollision0" shapeId="10" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4209" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="wallCollision1" shapeId="11" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4210" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="wallCollision2" shapeId="12" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4211" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="wallCollision3" shapeId="13" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="350" nodeId="4212" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="fillVolume" translation="0 3.84 0" scale="0.8 0.8 0.8" shapeId="14" clipDistance="350" nodeId="4213" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <Shape name="exactFillRootNode" translation="0 9 0" scale="0.8 0.8 0.8" shapeId="15" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" clipDistance="350" nodeId="4214" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3972"/>
+      <TransformGroup name="fillAim" translation="0 9.024 0" scale="0.8 0.8 0.8" nodeId="4215"/>
+      <TransformGroup name="dischargeNode" translation="0 3.45 0" scale="0.8 0.8 0.8" nodeId="4216"/>
+      <TransformGroup name="effectMount" translation="0 3.856 0" scale="0.8 0.8 0.8" nodeId="4217">
+        <Shape name="pipeEffect" rotation="90 0 0" scale="7.5 7.5 1.52298" shapeId="16" visibility="false" clipDistance="300" nodeId="4218" castsShadows="true" receiveShadows="true" materialIds="3971"/>
+      </TransformGroup>
+      <TransformGroup name="exitPoint" translation="4.64 0.12 2.96" scale="0.8 0.8 0.8" nodeId="4219"/>
+      <TransformGroup name="enterPoint" translation="3.92 1.04 2.96" scale="0.8 0.8 0.8" nodeId="4220"/>
+      <TransformGroup name="cameraRot" translation="0 4.4 0" scale="0.8 0.8 0.8" nodeId="4221">
+        <Camera name="camera" translation="0 6.5 22" rotation="-17.5 0 0" nodeId="4222" fov="60" nearClip="0.1" farClip="1000" orthographicHeight="1"/>
+      </TransformGroup>
+      <Shape name="motorMount" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="17" clipDistance="350" nodeId="4223" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+      <Shape name="motorHousing" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="18" clipDistance="350" nodeId="4224" castsShadows="true" receiveShadows="true" materialIds="3978"/>
+      <Shape name="motorFin0" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="19" clipDistance="350" nodeId="4225" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+      <Shape name="motorFin1" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="20" clipDistance="350" nodeId="4226" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+      <Shape name="motorFin2" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="21" clipDistance="350" nodeId="4227" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+      <Shape name="motorFin3" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="22" clipDistance="350" nodeId="4228" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+      <Shape name="motorFin4" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="23" clipDistance="350" nodeId="4229" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+      <Shape name="motorFin5" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="24" clipDistance="350" nodeId="4230" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+      <Shape name="motorFin6" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="25" clipDistance="350" nodeId="4231" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+      <Shape name="motorFin7" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="26" clipDistance="350" nodeId="4232" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+      <Shape name="gearbox" translation="0.8 0.06 0" scale="0.8 0.8 0.8" shapeId="27" clipDistance="350" nodeId="4233" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+      <TransformGroup name="controlBox" scale="0.8 0.8 0.8" nodeId="4234"/>
+      <TransformGroup name="buttonStart" scale="0.8 0.8 0.8" nodeId="4235"/>
+      <TransformGroup name="buttonStop" scale="0.8 0.8 0.8" nodeId="4236"/>
+      <TransformGroup name="hydraulicGate" scale="0.8 0.8 0.8" nodeId="4237">
+        <TransformGroup name="gateSlide" nodeId="4238">
+          <Shape name="gatePlate" shapeId="28" clipDistance="250" nodeId="4239" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+          <Shape name="gateLeadingSeal" shapeId="29" clipDistance="250" nodeId="4240" castsShadows="true" receiveShadows="true" materialIds="3997"/>
+          <Shape name="gateCrosshead" shapeId="30" nodeId="4241" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+          <Shape name="pistonRodLeft" shapeId="31" visibility="false" clipDistance="250" nodeId="4242" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="rodEyeLeft" shapeId="32" visibility="false" clipDistance="250" nodeId="4243" castsShadows="true" receiveShadows="true" materialIds="3965"/>
+          <Shape name="frontPinLeft" shapeId="33" visibility="false" clipDistance="250" nodeId="4244" castsShadows="true" receiveShadows="true" materialIds="3969"/>
+          <Shape name="movingLugLeft" shapeId="34" visibility="false" clipDistance="250" nodeId="4245" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+          <Shape name="pistonRodRight" shapeId="35" visibility="false" clipDistance="250" nodeId="4246" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="rodEyeRight" shapeId="36" visibility="false" clipDistance="250" nodeId="4247" castsShadows="true" receiveShadows="true" materialIds="3965"/>
+          <Shape name="frontPinRight" shapeId="37" visibility="false" clipDistance="250" nodeId="4248" castsShadows="true" receiveShadows="true" materialIds="3969"/>
+          <Shape name="movingLugRight" shapeId="38" visibility="false" clipDistance="250" nodeId="4249" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+          <TransformGroup name="movingAstecTips" nodeId="4250">
+            <Shape name="frontAstecframeLeft" shapeId="39" nodeId="4251" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+            <Shape name="frontAstecchromeLeft" shapeId="40" nodeId="4252" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+            <Shape name="frontForkFootLeft-0.066" shapeId="41" visibility="false" nodeId="4253" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+            <Shape name="frontForkFootLeft0.066" shapeId="42" visibility="false" nodeId="4254" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+            <Shape name="pistonRodLeft" translation="0 0 -0.257981" scale="1 1 1.09014" shapeId="43" nodeId="4255" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+            <Shape name="frontAstecframeRight" shapeId="44" nodeId="4256" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+            <Shape name="frontAstecchromeRight" shapeId="45" nodeId="4257" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+            <Shape name="frontForkFootRight-0.066" shapeId="46" visibility="false" nodeId="4258" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+            <Shape name="frontForkFootRight0.066" shapeId="47" visibility="false" nodeId="4259" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+            <Shape name="pistonRodRight" translation="0 0 -0.257981" scale="1 1 1.09014" shapeId="48" nodeId="4260" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          </TransformGroup>
+        </TransformGroup>
+        <Shape name="guideLeft" translation="0.19 0 0" scale="1.25 1 1" shapeId="49" clipDistance="250" nodeId="4261" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="guideUpperLeft" translation="-0.2 0 0" shapeId="50" clipDistance="250" nodeId="4262" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="barrelLeft" translation="0 0 0.0574302" scale="1 1 0.977654" shapeId="51" clipDistance="250" nodeId="4263" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="glandLeft" shapeId="52" visibility="false" clipDistance="250" nodeId="4264" castsShadows="true" receiveShadows="true" materialIds="3965"/>
+        <Shape name="endCapLeft" shapeId="53" clipDistance="250" nodeId="4265" castsShadows="true" receiveShadows="true" materialIds="3965"/>
+        <Shape name="frontCylinderSaddleLeft" translation="0 0 0.243636" scale="1 1 0.909091" shapeId="54" visibility="false" clipDistance="250" nodeId="4266" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="rearPinLeft" translation="0 0 0.1" shapeId="55" visibility="false" clipDistance="250" nodeId="4267" castsShadows="true" receiveShadows="true" materialIds="3969"/>
+        <Shape name="rearCylinderBaseLeft" translation="0 2.93247 0.1" scale="1 0.361118 1" shapeId="56" visibility="false" clipDistance="250" nodeId="4268" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="rearClevisLeft-0.15" translation="0 0 0.1" shapeId="57" visibility="false" clipDistance="250" nodeId="4269" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="rearClevisLeft0.15" translation="0 0 0.1" shapeId="58" visibility="false" clipDistance="250" nodeId="4270" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="flangeBracketLeft-0.83" translation="0 3.3825 0" scale="1 0.25 1" shapeId="59" visibility="false" clipDistance="250" nodeId="4271" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="flangeBracketLeft0.83" translation="0 3.3825 0" scale="1 0.25 1" shapeId="60" visibility="false" clipDistance="250" nodeId="4272" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="guideRight" translation="-0.19 0 0" scale="1.25 1 1" shapeId="61" clipDistance="250" nodeId="4273" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="guideUpperRight" translation="0.2 0 0" shapeId="62" clipDistance="250" nodeId="4274" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="barrelRight" translation="0 0 0.0574302" scale="1 1 0.977654" shapeId="63" clipDistance="250" nodeId="4275" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="glandRight" shapeId="64" visibility="false" clipDistance="250" nodeId="4276" castsShadows="true" receiveShadows="true" materialIds="3965"/>
+        <Shape name="endCapRight" shapeId="65" clipDistance="250" nodeId="4277" castsShadows="true" receiveShadows="true" materialIds="3965"/>
+        <Shape name="frontCylinderSaddleRight" translation="0 0 0.243636" scale="1 1 0.909091" shapeId="66" visibility="false" clipDistance="250" nodeId="4278" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="rearPinRight" translation="0 0 0.1" shapeId="67" visibility="false" clipDistance="250" nodeId="4279" castsShadows="true" receiveShadows="true" materialIds="3969"/>
+        <Shape name="rearCylinderBaseRight" translation="0 2.93247 0.1" scale="1 0.361118 1" shapeId="68" visibility="false" clipDistance="250" nodeId="4280" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="rearClevisRight-0.15" translation="0 0 0.1" shapeId="69" visibility="false" clipDistance="250" nodeId="4281" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="rearClevisRight0.15" translation="0 0 0.1" shapeId="70" visibility="false" clipDistance="250" nodeId="4282" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="flangeBracketRight-0.83" translation="0 3.3825 0" scale="1 0.25 1" shapeId="71" visibility="false" clipDistance="250" nodeId="4283" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="flangeBracketRight0.83" translation="0 3.3825 0" scale="1 0.25 1" shapeId="72" visibility="false" clipDistance="250" nodeId="4284" castsShadows="true" receiveShadows="true" materialIds="3973"/>
+        <Shape name="rearHydraulicSupportTopFlange" shapeId="73" nodeId="4285" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="rearHydraulicSupportBottomFlange" shapeId="74" nodeId="4286" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="rearHydraulicSupportWeb" shapeId="75" nodeId="4287" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="motorSupportFrontTopFlange" translation="0.0834182 0.961 0" scale="0.958704 0.8 1" shapeId="76" clipDistance="250" nodeId="4288" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="motorSupportFrontBottomFlange" translation="0.0834182 0.961 0" scale="0.958704 0.8 1" shapeId="77" clipDistance="250" nodeId="4289" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="motorSupportFrontWeb" translation="0.0834182 0.961 0" scale="0.958704 0.8 1" shapeId="78" clipDistance="250" nodeId="4290" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="motorSupportRearTopFlange" translation="0.0834182 0.961 0" scale="0.958704 0.8 1" shapeId="79" clipDistance="250" nodeId="4291" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="motorSupportRearBottomFlange" translation="0.0834182 0.961 0" scale="0.958704 0.8 1" shapeId="80" clipDistance="250" nodeId="4292" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="motorSupportRearWeb" translation="0.0834182 0.961 0" scale="0.958704 0.8 1" shapeId="81" clipDistance="250" nodeId="4293" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="outletSideSeal-0.69" shapeId="82" clipDistance="250" nodeId="4294" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="outletSideSeal0.69" shapeId="83" clipDistance="250" nodeId="4295" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="outletEndSeal-0.69" shapeId="84" clipDistance="250" nodeId="4296" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="outletEndSeal0.69" shapeId="85" clipDistance="250" nodeId="4297" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="guideWeb-1.035" translation="-0.2 0 0" shapeId="86" clipDistance="250" nodeId="4298" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="guideWeb1.035" translation="0.2 0 0" shapeId="87" clipDistance="250" nodeId="4299" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="hydraulicManifold" shapeId="88" clipDistance="250" nodeId="4300" castsShadows="true" receiveShadows="true" materialIds="3965"/>
+        <Shape name="manifoldBracket" translation="0 0.77 0" scale="1 0.833333 1" shapeId="89" clipDistance="250" nodeId="4301" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="pumpCoupler0" translation="0 0.075 0" shapeId="90" clipDistance="250" nodeId="4302" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="pumpPortNut0" translation="0 0.075 0" shapeId="91" clipDistance="250" nodeId="4303" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="mainHydraulic0" shapeId="92" nodeId="4304" castsShadows="true" receiveShadows="true" materialIds="3997"/>
+        <Shape name="mainHydraulic0CrimpStart" translation="0 0.075 0" shapeId="93" clipDistance="250" nodeId="4305" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="mainHydraulic0CrimpEnd" shapeId="94" nodeId="4306" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="hydraulicPort0-0.96" translation="0 3.78692 -0.0275" scale="1 0.230769 1" shapeId="95" clipDistance="250" nodeId="4307" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="branch0-0.96" translation="0 0 -0.0275" shapeId="96" clipDistance="250" nodeId="4308" castsShadows="true" receiveShadows="true" materialIds="3997"/>
+        <Shape name="branch0-0.96CrimpStart" translation="0 0 -0.0275" shapeId="97" nodeId="4309" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="branch0-0.96CrimpEnd" translation="0 0 -0.0275" shapeId="98" clipDistance="250" nodeId="4310" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="hydraulicPort00.96" translation="0 3.78692 -0.0275" scale="1 0.230769 1" shapeId="99" clipDistance="250" nodeId="4311" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="branch00.96" translation="0 0 -0.0275" shapeId="100" clipDistance="250" nodeId="4312" castsShadows="true" receiveShadows="true" materialIds="3997"/>
+        <Shape name="branch00.96CrimpStart" translation="0 0 -0.0275" shapeId="101" nodeId="4313" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="branch00.96CrimpEnd" translation="0 0 -0.0275" shapeId="102" clipDistance="250" nodeId="4314" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="pumpCoupler1" translation="0 0.075 0" shapeId="103" clipDistance="250" nodeId="4315" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="pumpPortNut1" translation="0 0.075 0" shapeId="104" clipDistance="250" nodeId="4316" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="mainHydraulic1" shapeId="105" nodeId="4317" castsShadows="true" receiveShadows="true" materialIds="3997"/>
+        <Shape name="mainHydraulic1CrimpStart" translation="0 0.075 0" shapeId="106" clipDistance="250" nodeId="4318" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="mainHydraulic1CrimpEnd" shapeId="107" nodeId="4319" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="hydraulicPort1-0.96" shapeId="108" clipDistance="250" nodeId="4320" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="branch1-0.96" shapeId="109" clipDistance="250" nodeId="4321" castsShadows="true" receiveShadows="true" materialIds="3997"/>
+        <Shape name="branch1-0.96CrimpStart" shapeId="110" nodeId="4322" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="branch1-0.96CrimpEnd" shapeId="111" clipDistance="250" nodeId="4323" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="hydraulicPort10.96" shapeId="112" clipDistance="250" nodeId="4324" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="branch10.96" shapeId="113" clipDistance="250" nodeId="4325" castsShadows="true" receiveShadows="true" materialIds="3997"/>
+        <Shape name="branch10.96CrimpStart" shapeId="114" nodeId="4326" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="branch10.96CrimpEnd" shapeId="115" clipDistance="250" nodeId="4327" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <TransformGroup name="fixedAstecTips" nodeId="4328">
+          <Shape name="rearAstecframeLeft" shapeId="116" nodeId="4329" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+          <Shape name="rearAstecchromeLeft" shapeId="117" nodeId="4330" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="rearForkFootLeft-0.066" translation="0 2.67429 0.775833" scale="1 0.428571 0.833333" shapeId="118" visibility="false" nodeId="4331" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+          <Shape name="rearForkFootLeft0.066" translation="0 2.67429 0.775833" scale="1 0.428571 0.833333" shapeId="119" visibility="false" nodeId="4332" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+          <Shape name="AstecGlandLeft" shapeId="120" nodeId="4333" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+          <Shape name="rearAstecframeRight" shapeId="121" nodeId="4334" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+          <Shape name="rearAstecchromeRight" shapeId="122" nodeId="4335" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="rearForkFootRight-0.066" translation="0 2.67429 0.775833" scale="1 0.428571 0.833333" shapeId="123" visibility="false" nodeId="4336" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+          <Shape name="rearForkFootRight0.066" translation="0 2.67429 0.775833" scale="1 0.428571 0.833333" shapeId="124" visibility="false" nodeId="4337" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+          <Shape name="AstecGlandRight" shapeId="125" nodeId="4338" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+        </TransformGroup>
+        <Shape name="motorBentBrackets125" shapeId="126" nodeId="4339" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="motorBracketBolts125" translation="0 0.19 0" shapeId="127" nodeId="4340" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <Shape name="motorStructureAngles126" translation="0 -0.04 0" shapeId="128" nodeId="4341" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+        <Shape name="motorStructureBolts126" translation="0 -0.04 0" shapeId="129" nodeId="4342" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        <TransformGroup name="astecDriveMotor" nodeId="4343">
+          <Shape name="astecMotorPart1" shapeId="130" nodeId="4344" castsShadows="true" receiveShadows="true" materialIds="3977"/>
+          <Shape name="astecMotorPart2" shapeId="131" nodeId="4345" castsShadows="true" receiveShadows="true" materialIds="3996"/>
+          <Shape name="astecMotorPart3" shapeId="132" nodeId="4346" castsShadows="true" receiveShadows="true" materialIds="3968"/>
+          <Shape name="astecMotorPart5" shapeId="133" nodeId="4347" castsShadows="true" receiveShadows="true" materialIds="3967"/>
+          <Shape name="astecMotorPart6" shapeId="134" nodeId="4348" castsShadows="true" receiveShadows="true" materialIds="3974"/>
+          <Shape name="astecMotorMount" shapeId="135" nodeId="4349" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+          <Shape name="astecMotorPedestal3.35" shapeId="136" nodeId="4350" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+          <Shape name="astecMotorPedestal3.65" shapeId="137" nodeId="4351" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+          <Shape name="astecMotorTopPlate" shapeId="138" nodeId="4352" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+          <Shape name="astecMountBolts" shapeId="139" nodeId="4353" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="astecCouplingHousing" shapeId="140" nodeId="4354" castsShadows="true" receiveShadows="true" materialIds="3998"/>
+          <Shape name="astecCouplingBolts" shapeId="141" nodeId="4355" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="motorPanelConduit" nodeId="4356">
+          <Shape name="motorPanelBlackHose" shapeId="142" nodeId="4357" castsShadows="true" receiveShadows="true" materialIds="3997"/>
+          <Shape name="motorPanelGland" shapeId="143" nodeId="4358" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="motorPanelClamps" shapeId="144" nodeId="4359" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="motorPanelClampSpacers" shapeId="145" nodeId="4360" castsShadows="true" receiveShadows="true" materialIds="3970"/>
+          <Shape name="motorPanelClampBolts" shapeId="146" nodeId="4361" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+      </TransformGroup>
+      <Shape name="dieselFillRoot" translation="4.04 0.96 3.6" scale="0.0551724 3.2 0.0551724" shapeId="15" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="4362" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <TransformGroup name="braceBolts" scale="0.8 0.8 0.8" nodeId="4363">
+        <TransformGroup name="braceBolt0" translation="4.51665 5.80174 -4.03011" rotation="0 90 0" nodeId="4364">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4365" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4366" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4367" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4368" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4369" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt1" translation="4.51665 5.92952 -3.93381" rotation="0 90 0" nodeId="4370">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4371" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4372" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4373" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4374" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4375" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt2" translation="4.51665 10.7109 -0.330781" rotation="0 90 0" nodeId="4376">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4377" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4378" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4379" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4380" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4381" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt3" translation="4.51665 10.5831 -0.427072" rotation="0 90 0" nodeId="4382">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4383" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4384" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4385" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4386" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4387" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt4" translation="-4.51666 5.77939 -4.0301" rotation="0 90 0" nodeId="4388">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4389" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4390" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4391" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4392" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4393" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt5" translation="-4.51666 5.90717 -3.93381" rotation="0 90 0" nodeId="4394">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4395" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4396" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4397" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4398" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4399" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt6" translation="-4.51666 10.6886 -0.33078" rotation="0 90 0" nodeId="4400">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4401" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4402" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4403" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4404" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4405" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt7" translation="-4.51666 10.5608 -0.42707" rotation="0 90 0" nodeId="4406">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4407" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4408" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4409" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4410" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4411" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt8" translation="-4.51666 10.7012 0.330785" rotation="0 90 0" nodeId="4412">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4413" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4414" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4415" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4416" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4417" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt9" translation="-4.51666 10.5734 0.427076" rotation="0 90 0" nodeId="4418">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4419" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4420" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4421" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4422" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4423" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt10" translation="-4.51666 5.79206 4.03011" rotation="0 90 0" nodeId="4424">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4425" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4426" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4427" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4428" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4429" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt11" translation="-4.51666 5.91984 3.93382" rotation="0 90 0" nodeId="4430">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4431" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4432" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4433" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4434" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4435" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt12" translation="-3.96291 5.80472 4.52268" nodeId="4436">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4437" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4438" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4439" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4440" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4441" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt13" translation="-3.86662 5.9325 4.52268" nodeId="4442">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4443" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4444" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4445" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4446" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4447" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt14" translation="-0.263585 10.7139 4.52268" nodeId="4448">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4449" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4450" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4451" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4452" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4453" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt15" translation="-0.359875 10.5861 4.52268" nodeId="4454">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4455" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4456" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4457" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4458" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4459" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt16" translation="0.288915 10.7012 4.52268" nodeId="4460">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4461" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4462" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4463" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4464" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4465" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt17" translation="0.385206 10.5734 4.52268" nodeId="4466">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4467" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4468" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4469" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4470" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4471" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt18" translation="3.98824 5.79205 4.52268" nodeId="4472">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4473" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4474" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4475" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4476" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4477" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt19" translation="3.89195 5.91984 4.52268" nodeId="4478">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4479" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4480" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4481" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4482" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4483" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt20" translation="4.51665 10.7012 0.330785" rotation="0 90 0" nodeId="4484">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4485" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4486" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4487" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4488" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4489" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt21" translation="4.51665 10.5734 0.427076" rotation="0 90 0" nodeId="4490">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4491" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4492" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4493" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4494" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4495" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt22" translation="4.51665 5.79206 4.03011" rotation="0 90 0" nodeId="4496">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4497" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4498" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4499" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4500" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4501" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt23" translation="4.51665 5.91984 3.93382" rotation="0 90 0" nodeId="4502">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4503" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4504" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4505" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4506" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4507" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt24" translation="-3.98824 5.80472 -4.52172" nodeId="4508">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4509" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4510" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4511" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4512" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4513" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt25" translation="-3.89195 5.9325 -4.52172" nodeId="4514">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4515" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4516" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4517" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4518" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4519" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt26" translation="-0.288918 10.7139 -4.52172" nodeId="4520">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4521" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4522" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4523" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4524" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4525" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt27" translation="-0.385209 10.5861 -4.52172" nodeId="4526">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4527" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4528" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4529" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4530" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4531" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt28" translation="0.263577 10.7139 -4.52172" nodeId="4532">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4533" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4534" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4535" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4536" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4537" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt29" translation="0.359867 10.5861 -4.52172" nodeId="4538">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4539" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4540" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4541" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4542" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4543" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt30" translation="3.9629 5.80472 -4.52172" nodeId="4544">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4545" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4546" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4547" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4548" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4549" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt31" translation="3.86661 5.9325 -4.52172" nodeId="4550">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4551" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4552" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4553" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4554" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4555" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt32" translation="-4.51666 0.342221 -3.99427" rotation="0 90 0" nodeId="4556">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4557" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4558" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4559" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4560" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4561" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt33" translation="-4.51666 0.428542 -3.91091" rotation="0 90 0" nodeId="4562">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4563" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4564" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4565" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4566" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4567" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt34" translation="-4.51666 4.77044 -0.255117" rotation="0 90 0" nodeId="4568">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4569" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4570" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4571" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4572" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4573" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt35" translation="-4.51666 4.68412 -0.338476" rotation="0 90 0" nodeId="4574">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4575" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4576" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4577" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4578" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4579" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt36" translation="-4.51666 4.77044 0.255119" rotation="0 90 0" nodeId="4580">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4581" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4582" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4583" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4584" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4585" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt37" translation="-4.51666 4.68412 0.338478" rotation="0 90 0" nodeId="4586">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4587" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4588" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4589" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4590" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4591" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt38" translation="-4.51666 0.342222 3.99427" rotation="0 90 0" nodeId="4592">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4593" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4594" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4595" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4596" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4597" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt39" translation="-4.51666 0.428542 3.91091" rotation="0 90 0" nodeId="4598">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4599" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4600" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4601" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4602" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4603" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt40" translation="4.51665 4.77044 0.255119" rotation="0 90 0" nodeId="4604">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4605" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4606" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4607" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4608" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4609" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt41" translation="4.51665 4.68412 0.338478" rotation="0 90 0" nodeId="4610">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4611" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4612" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4613" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4614" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4615" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt42" translation="4.51665 0.342222 3.99427" rotation="0 90 0" nodeId="4616">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4617" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4618" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4619" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4620" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4621" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt43" translation="4.51665 0.428542 3.91091" rotation="0 90 0" nodeId="4622">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4623" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4624" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4625" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4626" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4627" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt44" translation="4.51665 0.342221 -3.99427" rotation="0 90 0" nodeId="4628">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4629" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4630" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4631" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4632" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4633" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt45" translation="4.51665 0.428542 -3.91091" rotation="0 90 0" nodeId="4634">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4635" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4636" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4637" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4638" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4639" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt46" translation="4.51665 4.77044 -0.255118" rotation="0 90 0" nodeId="4640">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4641" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4642" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4643" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4644" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4645" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+        <TransformGroup name="braceBolt47" translation="4.51665 4.68412 -0.338477" rotation="0 90 0" nodeId="4646">
+          <Shape name="boltHead" translation="-1.1875 -3.35625 0.0577082" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4647" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerHead" translation="-2.48966 -7.03655 0.00389" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4648" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="washerNut" translation="-2.48966 -7.03655 0.04811" scale="1.31034 1.31034 0.0615385" shapeId="93" clipDistance="100" nodeId="4649" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="nut" translation="-1.1875 -3.35625 0.125928" scale="0.625 0.625 0.363636" shapeId="91" clipDistance="100" nodeId="4650" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          <Shape name="boltShank" translation="-0.651429 -1.84114 0.179237" scale="0.342857 0.342857 0.572686" shapeId="90" clipDistance="100" nodeId="4651" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="hopperAccessories" scale="0.8 0.8 0.8" nodeId="4652">
+        <TransformGroup name="greyControlPanel" translation="-0.357075 0 4.54" rotation="0 90 0" scale="1.25 1.25 1.25" nodeId="4653">
+          <Shape name="powerpack_panel_cabinet_0" translation="0 -0.5 0" shapeId="147" nodeId="4654" castsShadows="true" receiveShadows="true" materialIds="3986,3983,3987,3985,3984"/>
+          <Shape name="powerpack_panel_buttons_0" translation="0 -0.5 0" shapeId="148" nodeId="4655" castsShadows="true" receiveShadows="true" materialIds="3981,3981,3994,3990,3993,3980,3981"/>
+          <Shape name="powerpack_panel_button_conveyor_strt_1_0" translation="0 -0.5 0" shapeId="149" nodeId="4656" castsShadows="true" receiveShadows="true" materialIds="3990,3991"/>
+          <Shape name="powerpack_panel_button_conveyor_strt_2_0" translation="0 -0.5 0" shapeId="150" nodeId="4657" castsShadows="true" receiveShadows="true" materialIds="3992,3990"/>
+          <Shape name="powerpack_panel_button_conveyor_UpDwn_1_0" translation="0 -0.5 0" shapeId="151" nodeId="4658" castsShadows="true" receiveShadows="true" materialIds="3991,3990"/>
+          <Shape name="powerpack_panel_button_conveyor_UpDwn_2_0" translation="0 -0.5 0" shapeId="152" nodeId="4659" castsShadows="true" receiveShadows="true" materialIds="3992,3990"/>
+          <Shape name="powerpack_panel_button_light_1_0" translation="0 -0.5 0" shapeId="153" nodeId="4660" castsShadows="true" receiveShadows="true" materialIds="3990,3991"/>
+          <Shape name="powerpack_panel_button_light_2_0" translation="0 -0.5 0" shapeId="154" nodeId="4661" castsShadows="true" receiveShadows="true" materialIds="3992,3990"/>
+          <Shape name="powerpack_panel_button_pwrtvl_1_0" translation="0 -0.5 0" shapeId="155" nodeId="4662" castsShadows="true" receiveShadows="true" materialIds="3990,3991"/>
+          <Shape name="powerpack_panel_button_pwrtvl_2_0" translation="0 -0.5 0" shapeId="156" nodeId="4663" castsShadows="true" receiveShadows="true" materialIds="3992,3990"/>
+          <Shape name="powerpack_panel_button_stinger_1_0" translation="0 -0.5 0" shapeId="157" nodeId="4664" castsShadows="true" receiveShadows="true" materialIds="3991,3990"/>
+          <Shape name="powerpack_panel_button_stinger_2_0" translation="0 -0.5 0" shapeId="158" nodeId="4665" castsShadows="true" receiveShadows="true" materialIds="3992,3990"/>
+          <Shape name="powerpack_panel_starting_key_0" translation="-0.204434 1.57512 4.6288" rotation="1.22134e-11 -90 0" shapeId="159" nodeId="4666" castsShadows="true" receiveShadows="true" materialIds="3982"/>
+          <Shape name="powerpack_panel_button_estop_0" translation="0 -0.5 0" shapeId="160" nodeId="4667" castsShadows="true" receiveShadows="true" materialIds="3981,3981,3992"/>
+          <Shape name="powerpack_panel_light1_0" translation="0 -0.5 0" shapeId="161" nodeId="4668" castsShadows="true" receiveShadows="true" materialIds="3989"/>
+          <Shape name="powerpack_panel_light2_0" translation="0 -0.5 0" shapeId="162" nodeId="4669" castsShadows="true" receiveShadows="true" materialIds="3989"/>
+          <Shape name="powerpack_panel_glass_0" translation="0 -0.5 0" shapeId="163" nodeId="4670" castsShadows="true" receiveShadows="true" materialIds="3988"/>
+          <Shape name="powerpack_mounts" shapeId="164" visibility="false" nodeId="4671" castsShadows="false" receiveShadows="false" materialIds="3976"/>
+          <TransformGroup name="panel_clickPoint_start_1" translation="-0.131519 1.77688 4.63505" nodeId="4672"/>
+          <TransformGroup name="panel_clickPoint_start_2" translation="-0.131519 1.74083 4.63505" nodeId="4673"/>
+          <TransformGroup name="panel_clickPoint_travel_mode_1" translation="-0.131056 1.65517 4.63472" nodeId="4674"/>
+          <TransformGroup name="panel_clickPoint_travel_mode_2" translation="-0.131468 1.6188 4.63517" nodeId="4675"/>
+          <TransformGroup name="panel_clickPoint_light_1" translation="-0.0710928 1.77688 4.63505" nodeId="4676"/>
+          <TransformGroup name="panel_clickPoint_light_2" translation="-0.0712219 1.74082 4.63505" nodeId="4677"/>
+          <TransformGroup name="panel_clickPoint_pivot_On" translation="-0.0711959 1.65517 4.63517" nodeId="4678"/>
+          <TransformGroup name="panel_clickPoint_pivot_Off" translation="-0.0711958 1.6188 4.63517" nodeId="4679"/>
+          <TransformGroup name="panel_clickPoint_fold_Up" translation="-0.203907 1.65517 4.63883" nodeId="4680"/>
+          <TransformGroup name="panel_clickPoint_fold_Down" translation="-0.203907 1.61948 4.63517" nodeId="4681"/>
+          <TransformGroup name="panel_clickPoint_ignition1" translation="-0.204905 1.58005 4.6628" nodeId="4682"/>
+          <TransformGroup name="panel_clickPoint_ignition2" translation="-0.204905 1.5696 4.6628" nodeId="4683"/>
+          <TransformGroup name="panel_clickPoint_estop" translation="-0.212379 1.75544 4.66397" nodeId="4684"/>
+          <TransformGroup name="panelInteractionArea" translation="0.0221 1.45234 4.63017" nodeId="4685"/>
+        </TransformGroup>
+        <TransformGroup name="transportFrame" visibility="false" nodeId="4686">
+          <TransformGroup name="transportBeam0" translation="0 0.25 -4.53" nodeId="4687">
+            <Shape name="transportBottom0" shapeId="165" nodeId="4688" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <Shape name="transportOutside0" shapeId="166" nodeId="4689" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <TransformGroup name="reserved" nodeId="4690"/>
+            <TransformGroup name="reservedTransportCollision0" nodeId="4691"/>
+            <TransformGroup name="reservedTransportCollision4" nodeId="4692"/>
+          </TransformGroup>
+          <TransformGroup name="transportBeam1" translation="0 0.25 4.53" rotation="0 180 0" nodeId="4693">
+            <Shape name="transportBottom1" shapeId="165" nodeId="4694" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <Shape name="transportOutside1" shapeId="166" nodeId="4695" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <TransformGroup name="reserved" nodeId="4696"/>
+            <TransformGroup name="reservedTransportCollision1" nodeId="4697"/>
+            <TransformGroup name="reservedTransportCollision5" nodeId="4698"/>
+          </TransformGroup>
+          <TransformGroup name="transportBeam2" translation="-4.53 0.25 0" rotation="0 90 0" nodeId="4699">
+            <Shape name="transportBottom2" shapeId="167" nodeId="4700" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <Shape name="transportOutside2" shapeId="168" nodeId="4701" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <TransformGroup name="reserved" nodeId="4702"/>
+            <TransformGroup name="reservedTransportCollision2" nodeId="4703"/>
+            <TransformGroup name="reservedTransportCollision6" nodeId="4704"/>
+          </TransformGroup>
+          <TransformGroup name="transportBeam3" translation="4.53 0.25 0" rotation="0 -90 0" nodeId="4705">
+            <Shape name="transportBottom3" shapeId="167" nodeId="4706" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <Shape name="transportOutside3" shapeId="168" nodeId="4707" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <TransformGroup name="reserved" nodeId="4708"/>
+            <TransformGroup name="reservedTransportCollision3" nodeId="4709"/>
+            <TransformGroup name="reservedTransportCollision7" nodeId="4710"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="towHook0" translation="0 0.25 -4.8325" visibility="false" nodeId="4711">
+          <TransformGroup name="detailedCrusherRing" nodeId="4712">
+            <Shape name="ringPlate" shapeId="169" nodeId="4713" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <Shape name="redRing" shapeId="170" nodeId="4714" castsShadows="true" receiveShadows="true" materialIds="3995"/>
+            <Shape name="ringPivotBolts" shapeId="171" nodeId="4715" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          </TransformGroup>
+          <TransformGroup name="reserved" nodeId="4716"/>
+          <TransformGroup name="liftHook0" rotation="90 0 -90" nodeId="4717"/>
+          <TransformGroup name="liftHook0Reverse" rotation="-90 0 -90" nodeId="4718"/>
+        </TransformGroup>
+        <TransformGroup name="towHook1" translation="0 0.25 4.8325" rotation="0 180 0" visibility="false" nodeId="4719">
+          <TransformGroup name="detailedCrusherRing" nodeId="4720">
+            <Shape name="ringPlate" shapeId="169" nodeId="4721" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <Shape name="redRing" shapeId="170" nodeId="4722" castsShadows="true" receiveShadows="true" materialIds="3995"/>
+            <Shape name="ringPivotBolts" shapeId="171" nodeId="4723" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          </TransformGroup>
+          <TransformGroup name="reserved" nodeId="4724"/>
+          <TransformGroup name="liftHook1" rotation="90 0 -90" nodeId="4725"/>
+          <TransformGroup name="liftHook1Reverse" rotation="-90 0 -90" nodeId="4726"/>
+        </TransformGroup>
+        <TransformGroup name="towHook2" translation="-4.8325 0.25 0" rotation="0 90 0" visibility="false" nodeId="4727">
+          <TransformGroup name="detailedCrusherRing" nodeId="4728">
+            <Shape name="ringPlate" shapeId="169" nodeId="4729" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <Shape name="redRing" shapeId="170" nodeId="4730" castsShadows="true" receiveShadows="true" materialIds="3995"/>
+            <Shape name="ringPivotBolts" shapeId="171" nodeId="4731" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          </TransformGroup>
+          <TransformGroup name="reserved" nodeId="4732"/>
+          <TransformGroup name="liftHook2" rotation="90 0 -90" nodeId="4733"/>
+          <TransformGroup name="liftHook2Reverse" rotation="-90 0 -90" nodeId="4734"/>
+        </TransformGroup>
+        <TransformGroup name="towHook3" translation="4.8325 0.25 0" rotation="0 -90 0" visibility="false" nodeId="4735">
+          <TransformGroup name="detailedCrusherRing" nodeId="4736">
+            <Shape name="ringPlate" shapeId="169" nodeId="4737" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+            <Shape name="redRing" shapeId="170" nodeId="4738" castsShadows="true" receiveShadows="true" materialIds="3995"/>
+            <Shape name="ringPivotBolts" shapeId="171" nodeId="4739" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+          </TransformGroup>
+          <TransformGroup name="reserved" nodeId="4740"/>
+          <TransformGroup name="liftHook3" rotation="90 0 -90" nodeId="4741"/>
+          <TransformGroup name="liftHook3Reverse" rotation="-90 0 -90" nodeId="4742"/>
+        </TransformGroup>
+        <Shape name="controlPanelCollision" translation="5.195 1.85625 4.53" scale="1.25 1.25 1.25" shapeId="172" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4743" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="3998"/>
+        <TransformGroup name="panelAngleBrackets" translation="-1.2 0 -1.1325" scale="1.25 1.25 1.25" nodeId="4744">
+          <Shape name="bracket2Vertical" translation="4.81 1.40578 4.32" scale="0.0016486 2.2 0.266667" shapeId="173" nodeId="4745" castsShadows="true" receiveShadows="true" materialIds="3966"/>
+          <Shape name="bracket3Shelf" translation="4.93 1.12178 4.32" scale="0.0294393 0.072 0.266667" shapeId="173" nodeId="4746" castsShadows="true" receiveShadows="true" materialIds="3966"/>
+          <Shape name="bracket4Vertical" translation="4.81 1.40578 4.74" scale="0.0016486 2.2 0.266667" shapeId="173" nodeId="4747" castsShadows="true" receiveShadows="true" materialIds="3966"/>
+          <Shape name="bracket5Shelf" translation="4.93 1.12178 4.74" scale="0.0294393 0.072 0.266667" shapeId="173" nodeId="4748" castsShadows="true" receiveShadows="true" materialIds="3966"/>
+        </TransformGroup>
+        <TransformGroup name="upperBeamBoltedBrackets" translation="0 0 0.06" nodeId="4749">
+          <Shape name="fourBentBrackets" shapeId="174" nodeId="4750" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+          <Shape name="bracketChromeBolts" shapeId="175" nodeId="4751" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+        </TransformGroup>
+      </TransformGroup>
+      <Shape name="originalBoltsReplacedChrome" scale="0.8 0.8 0.8" shapeId="176" nodeId="4752" castsShadows="true" receiveShadows="true" materialIds="3979"/>
+      <TransformGroup name="transportPhysicsJoint" scale="0.8 0.8 0.8" nodeId="4753"/>
+      <TransformGroup name="transportCollisionBody" scale="0.8 0.8 0.8" nodeId="4754">
+        <TransformGroup name="transportCollisionBeam0" translation="0 0.25 -4.53" nodeId="4755">
+          <Shape name="transportCollision0" shapeId="177" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4756" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3998"/>
+          <Shape name="transportCollision4" shapeId="178" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4757" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3998"/>
+        </TransformGroup>
+        <TransformGroup name="transportCollisionBeam1" translation="0 0.25 4.53" rotation="0 180 0" nodeId="4758">
+          <Shape name="transportCollision1" shapeId="177" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4759" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3998"/>
+          <Shape name="transportCollision5" shapeId="178" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4760" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3998"/>
+        </TransformGroup>
+        <TransformGroup name="transportCollisionBeam2" translation="-4.53 0.25 0" rotation="0 90 0" nodeId="4761">
+          <Shape name="transportCollision2" shapeId="177" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4762" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3998"/>
+          <Shape name="transportCollision6" shapeId="178" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4763" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3998"/>
+        </TransformGroup>
+        <TransformGroup name="transportCollisionBeam3" translation="4.53 0.25 0" rotation="0 -90 0" nodeId="4764">
+          <Shape name="transportCollision3" shapeId="177" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4765" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3998"/>
+          <Shape name="transportCollision7" shapeId="178" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4766" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3998"/>
+        </TransformGroup>
+      </TransformGroup>
+      <Shape name="braceCollision0" shapeId="179" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4767" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision1" shapeId="180" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4768" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision2" shapeId="181" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4769" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision3" shapeId="182" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4770" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision4" shapeId="183" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4771" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision5" shapeId="184" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4772" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision6" shapeId="185" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4773" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision7" shapeId="186" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4774" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision8" shapeId="187" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4775" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision9" shapeId="188" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4776" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision10" shapeId="189" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4777" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="braceCollision11" shapeId="190" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4778" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="midBeamCollision0" shapeId="191" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4779" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="midBeamCollision1" shapeId="192" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4780" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="midBeamCollision2" shapeId="193" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4781" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="midBeamCollision3" shapeId="194" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4782" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+      <Shape name="hopperPaint" scale="0.8 0.8 0.8" shapeId="195" nodeId="4783" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+      <Shape name="beamsPaint" scale="0.8 0.8 0.8" shapeId="196" nodeId="4784" castsShadows="true" receiveShadows="true" materialIds="4789"/>
+      <Shape name="hydraulicAssemblyCollision" shapeId="197" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="4785" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3972"/>
+    </Shape>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="4711">
+      <Attribute name="thAttachPoint" type="boolean" value="true"/>
+    </UserAttribute>
+    <UserAttribute nodeId="4719">
+      <Attribute name="thAttachPoint" type="boolean" value="true"/>
+    </UserAttribute>
+    <UserAttribute nodeId="4727">
+      <Attribute name="thAttachPoint" type="boolean" value="true"/>
+    </UserAttribute>
+    <UserAttribute nodeId="4735">
+      <Attribute name="thAttachPoint" type="boolean" value="true"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

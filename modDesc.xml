@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<modDesc descVersion="117">
+  <author>Angellman</author>
+  <version>1.0.0.0</version>
+  <title>
+    <en>Mining Hopper with Auto Conveyor</en>
+    <fr>Trémie minière avec convoyeur automatique</fr>
+  </title>
+  <description>
+    <en>Mining Hopper with engine, automatic gate and transport frame.</en>
+    <fr>Trémie minière avec moteur, trappe automatique et châssis de transport.</fr>
+  </description>
+  <iconFilename>icon.dds</iconFilename>
+  <multiplayer supported="true" />
+  <specializations>
+    <specialization name="hopperControl" className="HopperControl" filename="scripts/HopperControl.lua" />
+    <specialization name="hopperTransport" className="HopperTransport" filename="scripts/HopperTransport.lua" />
+    <specialization name="hopperLock" className="HopperLock" filename="scripts/HopperLock.lua" />
+    <specialization name="hopperPanelProximity" className="HopperPanelProximity" filename="scripts/HopperPanelProximity.lua" />
+  </specializations>
+  <vehicleTypes>
+    <type name="Mininghopper" parent="conveyorBelt" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+      <specialization name="hopperControl" />
+      <specialization name="hopperTransport" />
+      <specialization name="hopperLock" />
+      <specialization name="hopperPanelProximity" />
+    </type>
+  </vehicleTypes>
+  <storeItems>
+    <storeItem xmlFilename="hopper_080.xml" />
+  </storeItems>
+  <l10n>
+    <text name="shopItem_miningHopper">
+      <en>Mining Hopper</en>
+      <fr>Trémie minière</fr>
+    </text>
+    <text name="hopper200K_function">
+      <en>Mining Hopper with engine, automatic gate and transport frame.</en>
+      <fr>Trémie minière avec moteur, trappe automatique et châssis de transport.</fr>
+    </text>
+    <text name="input_HOPPER_TRANSPORT">
+      <fr>Installer / retirer les poutres de transport</fr>
+      <en>Fit / remove transport frame</en>
+    </text>
+    <text name="input_HOPPER_LOCK">
+      <fr>Verrouiller / déverrouiller la trémie</fr>
+      <en>Lock / unlock hopper</en>
+    </text>
+    <text name="miningHopper_colorHopper">
+      <en>Hopper colour</en>
+      <fr>Couleur de la cuve</fr>
+    </text>
+    <text name="miningHopper_colorBeams">
+      <en>Braces and beams</en>
+      <fr>Traverses et poutres</fr>
+    </text>
+    <text name="miningHopper_colorFrame">
+      <en>Chassis colour</en>
+      <fr>Couleur du châssis</fr>
+    </text>
+    <text name="miningHopper_start">
+      <en>Turn key: start engine</en>
+      <fr>Tourner la clé : démarrer</fr>
+    </text>
+    <text name="miningHopper_stop">
+      <en>Turn key: stop engine</en>
+      <fr>Tourner la clé : arrêter</fr>
+    </text>
+    <text name="miningHopper_transportOn">
+      <en>Fit transport beams</en>
+      <fr>Installer les poutres de transport</fr>
+    </text>
+    <text name="miningHopper_transportOff">
+      <en>Remove transport beams</en>
+      <fr>Retirer les poutres de transport</fr>
+    </text>
+    <text name="miningHopper_emergencyStop">
+      <en>Emergency stop</en>
+      <fr>Arrêt d’urgence</fr>
+    </text>
+    <text name="miningHopper_unlock">
+      <en>Unlock hopper</en>
+      <fr>Déverrouiller la trémie</fr>
+    </text>
+    <text name="miningHopper_lock">
+      <en>Lock hopper</en>
+      <fr>Verrouiller la trémie</fr>
+    </text>
+  </l10n>
+  <actions>
+    <action name="HOPPER_TRANSPORT" category="VEHICLE" axisType="HALF" />
+    <action name="HOPPER_LOCK" category="VEHICLE" axisType="HALF" />
+  </actions>
+  <inputBinding>
+    <actionBinding action="HOPPER_TRANSPORT">
+      <binding device="KB_MOUSE_DEFAULT" input="KEY_x" axisComponent="+" neutralInput="0" index="1" />
+    </actionBinding>
+    <actionBinding action="HOPPER_LOCK">
+      <binding device="KB_MOUSE_DEFAULT" input="KEY_l" axisComponent="+" neutralInput="0" index="1" />
+    </actionBinding>
+  </inputBinding>
+</modDesc>
